@@ -1,7 +1,7 @@
 ---
 title: "The Riverside Suite"
 description: "Our flagship venue overlooking the Thames, perfect for large-scale conferences and gala dinners."
-capacity: 250
+capacity: 350
 sqm: 450
 features: ["Panoramic Views", "State-of-the-Art AV", "Private Terrace", "Integrated Bar"]
 heroImage: "https://images.pexels.com/photos/260689/pexels-photo-260689.jpeg"
